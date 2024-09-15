@@ -7,3 +7,4 @@ Even though Kurt Aland did an important job when he created the structure of syn
 * Section titles are not scalable. One of the most difficult part of the development process is that in every translation most of the section titles requires an individual discussion.
 * In section 1 there is no strong connection between the citations, besides their all start of a gospel. Just like the ending sections it could be separated.
 * Sub-parts are used rarely and questionably useful.
+* In section 85 Mk7,30 does not seem connected to the section title or the parallel gospels in the section.
