@@ -4,3 +4,4 @@ Even though Kurt Aland did an important job when he created the structure of syn
 
 * Section 361 refers to 1Cor15,3-8 which is not part of the four gospels.
 * Section 362 follows the non-canonical ending of Mark.
+* Section titles are not scalable. One of the most difficult part of the development process is that every section title of every translation requires an individual discussion.
