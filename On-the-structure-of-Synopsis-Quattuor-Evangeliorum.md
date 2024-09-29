@@ -8,3 +8,4 @@ Even though Kurt Aland did an important job when he created the structure of syn
 * In section 1 there is no strong connection between the citations, besides their all start of a gospel. Just like the ending sections it could be separated.
 * Sub-parts are used rarely and questionably useful.
 * In section 85 Mk7,30 does not seem connected to the section title or the parallel gospels in the section.
+* Sections 358, 359 and 360 contain a single parallel text without body text, so these sections could be omitted.
