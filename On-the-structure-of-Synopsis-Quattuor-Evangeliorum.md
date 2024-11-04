@@ -10,3 +10,4 @@ Even though Kurt Aland did an important job when he created the structure of syn
 * In section 85 Mk7,30 does not seem connected to the section title or the parallel gospels in the section.
 * Sections 358, 359 and 360 contain a single parallel text without body text, so these sections could be omitted.
 * Jn7,53 is in section 242. Consider replace it to section 241.
+* Although there appears to be a natural parallelism, section 172 is currently not parallel to section 230 (they are parallel in the other direction).
