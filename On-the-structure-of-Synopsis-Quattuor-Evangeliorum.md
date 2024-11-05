@@ -11,4 +11,4 @@ Even though Kurt Aland did an important job when he created the structure of syn
 * Sections 358, 359 and 360 contain a single parallel text without body text, so these sections could be omitted.
 * Jn7,53 is in section 242. Consider replace it to section 241.
 * Although there appears to be a natural parallelism, section 172 is currently not parallel to section 230 (they are parallel in the other direction).
-* The main body lk6,46-49 could be split into two parts: lk6,46 and lk6,47-49. This is similar to what happened with the parallel parts in mt7,21-23 and mt7,24-27; such a division would make the parallel pairs clearer.
+* The main body Lk6,46-49 could be split into two parts: Lk6,46 and Lk6,47-49. This is similar to what happened with the parallel parts in Mt7,21-23 and Mt7,24-27; such a division would make the parallel pairs clearer.
