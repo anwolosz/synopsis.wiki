@@ -1,0 +1,1 @@
+This page documents various notes about the sources we've used during development. These findings do not significantly impact the goals of [synopticus.org](https://www.synopticus.org). They are not scheduled for correction or modification.
