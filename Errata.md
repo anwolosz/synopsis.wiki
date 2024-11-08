@@ -1,0 +1,1 @@
+The following corrections for [synopticus.org](https://www.synopticus.org/) were identified after release.
