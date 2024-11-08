@@ -1,0 +1,1 @@
+This page lists the differences between the current implementation and the sources referenced at [synopticus.org/sources](https://www.synopticus.org/sources).
