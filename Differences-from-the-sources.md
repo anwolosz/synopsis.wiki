@@ -1,5 +1,5 @@
 This page lists the differences between the current implementation and the sources referenced at [synopticus.org/sources](https://www.synopticus.org/sources).
-
+## Synopsis Quattuor Evangeliorum
 Secondary parallels are not included.\
 Reason: Simplification.
 ***
@@ -18,17 +18,15 @@ Note: The numbering of other parts remains the same.
 In section 365, the quotation Mk16,15.19 has been separated to Mk16,15 and Mk16,19.\
 Reason: Simplification.
 ***
-In SZIT translation:\
+The structural names of Synopsis have been modified.\
+Reason: Unification, better readability, etc.
+## Szent István Társulati Biblia
 The quotation Mk6,6a in Synopsis is equivalent with quotation Mk6,6 in SZIT edition.\
 The quotation Mk6,6b in Synopsis is equivalent with beginning of quotation Mk6,7 in SZIT edition.\
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the SZIT publisher.
-***
-In BT translation:\
+## Biblia Tysiąclecia
 In section 229, the quotation Lk17,3a is equivalent with ending of quotation Lk17,2 in BT edition.\
 In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the BT publisher.
-***
-The structural names of Synopsis have been modified.\
-Reason: Unification, better readability, etc.
