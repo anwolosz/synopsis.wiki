@@ -1,1 +1,2 @@
 Everything we’ve noticed during the development process that doesn’t belong to any other page is collected here.
+* Nova Vulgata is parsed from [vatican.va](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_novum-testamentum_lt.html). Some typos have been noticed. A lot of typos are [known](https://www.sacredbible.org/articles/nova-vulgata-typos.htm), and some of them are corrected, but not all of them (e.g. "diffficile"). Due to a lack of expertise on Latin we did not fixed any typos in Nova Vulgata.
