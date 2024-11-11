@@ -1,4 +1,4 @@
-This page documents various notes about the sources we've used during development. These findings do not significantly impact the goals of [synopticus.org](https://www.synopticus.org).
+This page documents various inaccuracies of the sources we've noticed during development. These findings do not significantly impact the goals of [synopticus.org](https://www.synopticus.org).
 
 ## Findings
 
