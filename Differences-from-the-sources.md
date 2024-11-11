@@ -29,3 +29,6 @@ In section 229, the quotation Lk17,3a is equivalent with ending of quotation Lk1
 In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the BT publisher.
+***
+The structural names of Synopsis have been modified.\
+Reason: Unification, better readability, etc.
