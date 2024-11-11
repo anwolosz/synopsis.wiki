@@ -1,0 +1,1 @@
+Everything we’ve noticed during the development process that doesn’t belong to any other page is collected here.
