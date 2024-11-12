@@ -7,6 +7,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 Wrong order of sentences in [szentiras.hu API](https://szentiras.hu) : [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB)
 * 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:"
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
+* 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 
 ## Legend
 🔍 : Publisher not notified
