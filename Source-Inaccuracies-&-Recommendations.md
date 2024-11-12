@@ -13,6 +13,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Lk18,29/KNB](https://szentiras.hu/api/idezet/Lk18,29/KNB) double white space between words "testvéreit" and "vagy".
 * 🔍 [Jn11,11/KNB](https://szentiras.hu/api/idezet/Jn11,11/KNB) double white space between words "A" and "barátunk".
 * 🔍 [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) unnacessary whitespace before ".".
+* 🔍 [Lk21,9/KNB](https://szentiras.hu/api/idezet/Lk21,9/KNB) unnacessary whitespace before ";".
 * 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Do not considered xml tags as white space. Eg. if xml tags are white spaces [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) contains (not needed) double white space.
 
 ## Legend
