@@ -3,9 +3,9 @@ This page documents various inaccuracies of the sources we've noticed during dev
 ## Findings
 
 * 🔍 On [bible-researcher.com](https://www.bible-researcher.com/parallels3.html) in section 348. John citation is: 19.25-27. In Synopsis Quattuor Evangeliorum it is 19,24b-27.
-* 🔍 [szentiras.hu API](https://szentiras.hu) sometimes contains an unnecessary white space in the end of "szoveg" field. Eg: [Jn1,36/KG](https://szentiras.hu/api/idezet/Jn1,36/KG), [Jn20,16/KNB](https://szentiras.hu/api/idezet/Jn20,16/KNB).
+* 🔍 [szentiras.hu API](https://szentiras.hu) sometimes contains an unnecessary white space in the end of "szoveg" field. Eg. [Jn1,36/KG](https://szentiras.hu/api/idezet/Jn1,36/KG), [Jn20,16/KNB](https://szentiras.hu/api/idezet/Jn20,16/KNB).
 * 🔍 Wrong order of sentences in [szentiras.hu API](https://szentiras.hu) : [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB)
-* 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: <em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:
+* 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:"
 
 ## Legend
 🔍 : Publisher not notified
