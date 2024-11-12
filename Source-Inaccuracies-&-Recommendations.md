@@ -11,7 +11,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
 * 🔍 [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) unnacessary whitespace before ".".
-* 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): clarify if xml tags are considered as white space or not. Eg, [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) vs. 
+* 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Do not considered xml tags as white space. Eg. if xml tags are white spaces [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) contains (not needed) double white space.
 
 ## Legend
 🔍 : Publisher not notified
