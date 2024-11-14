@@ -16,6 +16,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Lk21,9/KNB](https://szentiras.hu/api/idezet/Lk21,9/KNB) unnacessary whitespace before ";".
 * 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Do not considered xml tags as white space. Eg. if xml tags are white spaces [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) contains (not needed) double white space.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" presented in API instead of "…?" in physical book.
+* 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 
 ## Legend
 🔍 : Publisher not notified
