@@ -19,7 +19,8 @@ In section 365, the quotation Mk16,15.19 has been separated to Mk16,15 and Mk16,
 Reason: Simplification.
 ***
 The structural names of Synopsis have been modified.\
-Reason: Unification, better readability, etc.
+Reason: Unification, better readability, etc.\
+Note: All the original structure titles are available at: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json). We have a [wiki page](https://github.com/anwolosz/synopsis/wiki/On-Structural-Titles) where we document our title naming process.
 ## Szent István Társulati Biblia
 The quotation Mk6,6a in Synopsis is equivalent with quotation Mk6,6 in SZIT edition.\
 The quotation Mk6,6b in Synopsis is equivalent with beginning of quotation Mk6,7 in SZIT edition.\
