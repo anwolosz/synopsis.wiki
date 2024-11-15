@@ -2,7 +2,7 @@ One of the persistent challenges when integrating a new Bible translation into [
 
 ## Sources for Creating New Translation's Structural Titles
 
-When creating or harmonizing section titles, consider the following sources:
+When creating or harmonizing structural titles, it’s helpful to take the following sources into account:
 * The biblical text corresponding to the main body text of the section.
 * Chapter and verse titles found in the given Bible translation, corresponding to the section.
 * Official title translations are available in four languages: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json).
