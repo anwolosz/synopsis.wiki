@@ -1,4 +1,4 @@
-# My menu
+# Table Of Contents
 
 ## [On Synopsis Quattuor Evangeliorum][on_synopsis_quattuor_evangeliorum]
 
