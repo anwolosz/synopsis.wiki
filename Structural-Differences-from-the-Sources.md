@@ -1,4 +1,4 @@
-This page lists the differences between the current implementation and the sources referenced at [synopticus.org/sources](https://www.synopticus.org/sources).
+This page lists the structural differences between the current implementation and the sources referenced at [synopticus.org/sources](https://www.synopticus.org/sources).
 ## Synopsis Quattuor Evangeliorum
 Secondary parallels are not included.\
 Reason: Simplification.
