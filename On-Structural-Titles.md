@@ -21,8 +21,8 @@ For example, the [SZIT](http://synopticus.org/en/SZIT/) translation is Catholic,
 ## A Flexible Process
 
 The section naming process is not strictly defined. Since these titles are not part of the original biblical text, we have some freedom in choosing them. That said, we strive to follow the above recommendations for consistency. Still, we acknowledge that there may still be inconsistencies. If you notice areas for improvement in title naming, please feel free to:
-* Open an issue ticket on [GitHub](https://github.com/anwolosz/synopsis).
-* Leave a note on our [errata page](https://github.com/anwolosz/synopsis/wiki/Errata).
+* Open an issue ticket on [GitHub](https://github.com/anwolosz/synopsis/issues).
+* Leave a note on our [Errata](https://github.com/anwolosz/synopsis/wiki/Errata) page.
 
 ## Get Involved
 
