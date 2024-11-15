@@ -30,4 +30,4 @@ If you have the capacity to help us harmonize or translate section titles, we’
 The following translations are pending on harmonization:
 * [**NV**](http://synopticus.org/en/NV/)
 * [**EU**](http://synopticus.org/en/EU/)
-* [**SBLGNT**](http://synopticus.org/en/SBLGNT/) (requires a Koine Greek translation 😊).
+* [**SBLGNT**](http://synopticus.org/en/SBLGNT/) (structural titles require Koine Greek translation 😊).
