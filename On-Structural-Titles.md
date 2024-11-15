@@ -6,7 +6,7 @@ When creating or harmonizing section titles, consider the following sources:
 * The biblical text corresponding to the main body text of the section.
 * Chapter and verse titles found in the given Bible translation, corresponding to the section.
 * Official title translations are available in four languages: [structure_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json)
-* All other translations already incorporated on [synopticus.org](synopticus.org).
+* All other translations already incorporated into [synopticus.org](synopticus.org).
 
 ## Recommendations for Title Naming
 
