@@ -1,4 +1,4 @@
-One of the persistent challenges when integrating a new Bible translation into [synopticus.org](synopticus.org) is managing part and section titles. This page provides some guidelines and recommendations for assigning section titles to ensure consistency and clarity.
+One of the persistent challenges when integrating a new Bible translation into [synopticus.org](https://www.synopticus.org/en/) is managing part and section titles. This page provides some guidelines and recommendations for assigning section titles to ensure consistency and clarity.
 
 ## Sources for Creating New Translation Section Titles
 
