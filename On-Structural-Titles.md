@@ -1,6 +1,6 @@
 One of the persistent challenges when integrating a new Bible translation into [synopticus.org](https://www.synopticus.org/en/) is managing part and section titles. This page provides some guidelines and recommendations for assigning structural titles to ensure consistency and clarity.
 
-## Sources for Creating New Translation Section Titles
+## Sources for Creating New Translation's Structural Titles
 
 When creating or harmonizing section titles, consider the following sources:
 * The biblical text corresponding to the main body text of the section.
