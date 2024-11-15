@@ -5,14 +5,14 @@ One of the persistent challenges when integrating a new Bible translation into [
 When creating or harmonizing section titles, consider the following sources:
 * The biblical text corresponding to the main body text of the section.
 * Chapter and verse titles found in the given Bible translation, corresponding to the section.
-* Official title translations are available in four languages: [structure_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json)
+* Official title translations are available in four languages: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json)
 * All other translations already incorporated into [synopticus.org](synopticus.org).
 
 ## Recommendations for Title Naming
 
 * **Leverage Existing Titles.** Don’t hesitate to use the chapter and verse titles found in the Bible edition being integrated.
 * **Use Biblical Quotes.** Where appropriate, incorporate quotes from the biblical text itself.
-* **Harmonize the Title with the Main Body Text.** Titles should align closely with the wording of the Bible text. For instance, both "The Marriage at Cana" and "The Wedding at Cana" could serve as section titles for [ESV_22](http://synopticus.org/en/ESV/22). We chose the latter because the Bible text uses the word "wedding". Harmonizing titles with the Bible text is generally an effective way to determine section titles. However there are a few (approximately 1%) exceptions: 
+* **Harmonize the Title with the Main Body Text.** Titles should align closely with the wording of the Bible text. For instance, both "The Marriage at Cana" and "The Wedding at Cana" could serve as section titles for [**ESV_22**](http://synopticus.org/en/ESV/22). We chose the latter because the Bible text uses the word "wedding". Harmonizing titles with the Bible text is generally an effective way to determine section titles. However there are a few (approximately 1%) exceptions: 
   - **Counter Example 1:** Based on the principle above, [KG_133](http://synopticus.org/en/EG/133) should be titled "A gyalomról". However, since this term is unfamiliar to most readers, we opted for the simpler title "A hálóról".
   - **Counter Example 2:** The consistent naming for [SZIT_346](http://synopticus.org/en/SZIT/346) would be "A két gonosztevő", but we retained the traditional title "A két lator" because this is how these figures are typically referenced.
 * **Consider the Bible’s Origins.** When possible, take into account the origin and denominational context of the Bible.
