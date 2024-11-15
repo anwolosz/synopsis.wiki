@@ -4,7 +4,7 @@ One of the persistent challenges when integrating a new Bible translation into [
 
 When creating or harmonizing structural titles, it’s helpful to take the following sources into account:
 * The biblical text corresponding to the main body text of the section.
-* Chapter and verse titles found in the given Bible translation, corresponding to the section.
+* Chapter and verse titles from the given Bible translation that correspond to the structural part.
 * Official title translations are available in four languages: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json).
 * All other translations already incorporated into [synopticus.org](synopticus.org).
 
