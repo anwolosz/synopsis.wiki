@@ -1,11 +1,12 @@
 # My menu
-[On the Structure of Synopsis Quattuor Evangeliorum][on_synopsis_quattuor_evangeliorum]
 
-[On Structural Titles][on_structural_titles]
+## [On the Structure of Synopsis Quattuor Evangeliorum][on_synopsis_quattuor_evangeliorum]
 
-[Notes][notes]
+## [On Structural Titles][on_structural_titles]
 
-[Errata][errata]
+## [Notes][notes]
+
+## [Errata][errata]
 
 [on_synopsis_quattuor_evangeliorum]: https://github.com/anwolosz/synopsis/wiki/On-the-Structure-of-Synopsis-Quattuor-Evangeliorum
 [on_structural_titles]: https://github.com/anwolosz/synopsis/wiki/On-Structural-Titles
