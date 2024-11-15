@@ -10,8 +10,8 @@ When creating or harmonizing section titles, consider the following sources:
 
 ## Recommendations for Title Naming
 
-* Leverage Existing Titles. Don’t hesitate to use the chapter and verse titles found in the Bible edition being translated.
-* Use Biblical Quotes. Where appropriate, incorporate quotes from the biblical text itself.
+* **Leverage Existing Titles.** Don’t hesitate to use the chapter and verse titles found in the Bible edition being integrated.
+* **Use Biblical Quotes.** Where appropriate, incorporate quotes from the biblical text itself.
 * Harmonize with Main body text.
   - Titles should be aligned with the wording of the Bible. For example, "The Marriage at Cana" and "The Wedding at Cana" both describe the same Gospel event, but for the ESV translation, we have chosen the latter as [ESV_22](http://synopticus.org/en/ESV/22) mentions the word "Marriage". Also we had to be carful to be a consistent in proper noun spellings. 
   - Consistency is important and should drive out choice in the vast majority of times, there are a few exceptions:
