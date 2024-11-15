@@ -5,7 +5,7 @@ One of the persistent challenges when integrating a new Bible translation into [
 When creating or harmonizing section titles, consider the following sources:
 * The biblical text corresponding to the main body text of the section.
 * Chapter and verse titles found in the given Bible translation, corresponding to the section.
-* Official title translations are available in four languages: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json)
+* Official title translations are available in four languages: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json).
 * All other translations already incorporated into [synopticus.org](synopticus.org).
 
 ## Recommendations for Title Naming
@@ -30,4 +30,4 @@ If you have the capacity to help us harmonize or translate section titles, we’
 The following translations are pending on harmonization:
 * [**NV**](http://synopticus.org/en/NV/)
 * [**EU**](http://synopticus.org/en/EU/)
-* [**SBLGNT**](http://synopticus.org/en/SBLGNT/) (structural titles require Koine Greek translation 😊).
+* [**SBLGNT**](http://synopticus.org/en/SBLGNT/) (structural titles require Koine Greek translation 😊)
