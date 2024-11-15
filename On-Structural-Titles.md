@@ -12,8 +12,7 @@ When creating or harmonizing section titles, consider the following sources:
 
 * **Leverage Existing Titles.** Don’t hesitate to use the chapter and verse titles found in the Bible edition being integrated.
 * **Use Biblical Quotes.** Where appropriate, incorporate quotes from the biblical text itself.
-* Harmonize with Main body text.
-  - Titles should be aligned with the wording of the Bible. For example, "The Marriage at Cana" and "The Wedding at Cana" both describe the same Gospel event, but for the ESV translation, we have chosen the latter as [ESV_22](http://synopticus.org/en/ESV/22) mentions the word "Marriage". Also we had to be carful to be a consistent in proper noun spellings. 
+* **Harmonize the Title with the Main body text.** Titles should be aligned with the wording of the Bible. For example, "The Marriage at Cana" and "The Wedding at Cana" both describe the same Gospel event, but for the ESV translation, we have chosen the latter as [ESV_22](http://synopticus.org/en/ESV/22) uses the word "Marriage". Also we had to be carful to be a consistent in proper noun spellings. 
   - Consistency is important and should drive out choice in the vast majority of times, there are a few exceptions:
     - Example 1: Based on the previous point [KG_133](http://synopticus.org/en/EG/133) should be titled "A gyalomról." Since this term is unknown for most readers, we chose the simpler  title "A hálóról"
     - Example 2: The consistent naming of [SZIT_346](http://synopticus.org/en/SZIT/346) would be "A két gonosztevő," but we preserved the traditional title "A két lator" because it the way how these persons are referenced.
