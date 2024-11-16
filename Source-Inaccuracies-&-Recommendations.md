@@ -18,7 +18,8 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Lk1,25/KNB](https://szentiras.hu/api/idezet/Lk1,25/KNB) no white space in "rámtekintett". Inaccuracy in physical book too.
 * 🔍 [Mt4,13/KNB](https://szentiras.hu/api/idezet/Mt4,13/KNB) no white space in "tengermenti". Inaccuracy in physical book too.
 * 🔍 [Mt5,8/KNB](https://szentiras.hu/api/idezet/Mt5,8/KNB) no white space in "tisztaszívűek". Inaccuracy in physical book too.
-* 🔍 [Mt5,20/KNB](https://szentiras.hu/api/idezet/Mt5,20/KNB) no white space in "igaz voltotok". Inaccuracy in physical book too.
+* 🔍 [Mt5,20/KNB](https://szentiras.hu/api/idezet/Mt5,20/KNB) no white space in "igazvoltotok". Inaccuracy in physical book too.
+* 🔍 [Mt6,1/KNB](https://szentiras.hu/api/idezet/Mt6,1/KNB) no white space in "igazvoltotokat". Inaccuracy in physical book too.
 * 🔍 [Lk9,58/KNB](https://szentiras.hu/api/idezet/Lk9,58/KNB) typo in "odujuk". Inaccuracy in physical book too.
 * 🔍 [Lk3,17/KNB](https://szentiras.hu/api/idezet/Lk3,17/KNB) typo in "magtárjába". Inaccuracy in physical book too.
 * 🔍 [Mk1,26/KNB](https://szentiras.hu/api/idezet/Mk1,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
