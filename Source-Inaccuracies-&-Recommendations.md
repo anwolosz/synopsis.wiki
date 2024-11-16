@@ -37,6 +37,9 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Integrate {} quotes from physical book consistently. Eg. [Lk1,48/KNB](https://szentiras.hu/api/idezet/Lk1,48/KNB) and [Mt8,4/KNB](https://szentiras.hu/api/idezet/Mt8,4/KNB) both contains {} quote in physical book, but only the first one does in API.
 * 🔍 [Jn21,1/KNB](https://szentiras.hu/api/idezet/Jn21,1/KNB) "Tibériási". Should it be "Tibériás" or "tibériási"?
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" presented in API instead of "…?" in physical book.
+* 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
+* 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
+* 🔍 [Jn18,23/SZIT](https://szentiras.hu/api/idezet/Jn18,23/SZIT) typo in "bizonyonyítsd". Inaccuracy in physical book too.
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 * 🔍 EU Mt9,6 the only verse what contains en dash. All other verses contains hyphen. Compare with EU Mk2,10.
 
