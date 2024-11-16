@@ -9,6 +9,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
 * 🔍 [Mt8,4/KNB](https://szentiras.hu/api/idezet/Mt8,4/KNB) no white space in "papnakés".
 * 🔍 [Mk13,14/KNB](https://szentiras.hu/api/idezet/Mk13,14/KNB) no white space in "gyalázatott".
+* 🔍 [Lk22,20/KNB](https://szentiras.hu/api/idezet/Lk22,20/KNB) no white space in "szövetségaz".
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
