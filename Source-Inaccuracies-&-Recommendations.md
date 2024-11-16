@@ -19,6 +19,9 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Mt4,13/KNB](https://szentiras.hu/api/idezet/Mt4,13/KNB) no white space in "tengermenti". Inaccuracy in physical book too.
 * 🔍 [Lk9,58/KNB](https://szentiras.hu/api/idezet/Lk9,58/KNB) typo in "odujuk". Inaccuracy in physical book too.
 * 🔍 [Lk3,17/KNB](https://szentiras.hu/api/idezet/Lk3,17/KNB) typo in "magtárjába". Inaccuracy in physical book too.
+* 🔍 [Mk1,26/KNB](https://szentiras.hu/api/idezet/Mk1,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
+* 🔍 [Mk9,26/KNB](https://szentiras.hu/api/idezet/Mk9,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
+* 🔍 [Lk9,42/KNB](https://szentiras.hu/api/idezet/Lk9,42/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
