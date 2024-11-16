@@ -12,7 +12,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Lk22,20/KNB](https://szentiras.hu/api/idezet/Lk22,20/KNB) no white space in "szövetségaz".
 * 🔍 [Mt12,42/KNB](https://szentiras.hu/api/idezet/Mt12,42/KNB) no white space in "királynőjeföl".
 * 🔍 [Lk11,31/KNB](https://szentiras.hu/api/idezet/Lk11,31/KNB) no white space in "királynőjefelkel".
-* 🔍 [Jn19,32/KNB](https://szentiras.hu/api/idezet/Jn19,32/KNB) no white space in "keresztrefeszítettnek".
+* 🔍 [Jn19,32/KNB](https://szentiras.hu/api/idezet/Jn19,32/KNB) no white space in "keresztrefeszítettnek". Inaccuracy in physical book too.
 * 🔍 [Lk21,21/KNB](https://szentiras.hu/api/idezet/Lk21,21/KNB) no white space in "ottlévők". Inaccuracy in physical book too.
 * 🔍 [Mk10,17/KNB](https://szentiras.hu/api/idezet/Mk10,17/KNB) no white space in "térdreesett". Inaccuracy in physical book too.
 * 🔍 [Lk1,25/KNB](https://szentiras.hu/api/idezet/Lk1,25/KNB) no white space in "rámtekintett". Inaccuracy in physical book too.
