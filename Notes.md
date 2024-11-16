@@ -8,3 +8,12 @@ Everything we’ve noticed during the development process that doesn’t belong 
 * 🔍 [Lk10,33/SZIT](https://szentiras.hu/api/idezet/Lk10,33/SZIT) the only verse here "szamariai" written instead of "szamáriai".
 * 🔍 KG unify usage of Judea/Júdea. The ratio is ~3 : 43 to Júdea.
 * 🔍 KG unify usage of Nátánael/Nátánáel. Based on the Greek script this name should be written similarly.
+
+## Legend
+🔍 : Publisher not notified
+
+⏳ : Publisher notified, but not responded
+
+✔️ : Publisher responded, corrective actions taken
+
+❌ : Publisher responded, rejection received
