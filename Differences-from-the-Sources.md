@@ -1,4 +1,12 @@
 ## Biblical differences
+* 🔍 SZIT quotation Mk6,6a in Synopsis is equivalent with quotation Mk6,6 in SZIT edition.\
+The quotation Mk6,6b in Synopsis is equivalent with beginning of quotation Mk6,7 in SZIT edition.\
+Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
+Note: Probably an error in the editing of the text of the SZIT publisher.
+* 🔍 BT quotation Lk17,3a is equivalent with ending of quotation Lk17,2 in BT edition.\
+In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
+Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
+Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 Wrong order of sentences in [szentiras.hu API](https://szentiras.hu) : [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB).
 * 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:".
 * 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
