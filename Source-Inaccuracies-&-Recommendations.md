@@ -16,6 +16,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Lk21,21/KNB](https://szentiras.hu/api/idezet/Lk21,21/KNB) no white space in "ottlévők". Inaccuracy in physical book too.
 * 🔍 [Mk10,17/KNB](https://szentiras.hu/api/idezet/Mk10,17/KNB) no white space in "térdreesett". Inaccuracy in physical book too.
 * 🔍 [Lk1,25/KNB](https://szentiras.hu/api/idezet/Lk1,25/KNB) no white space in "rámtekintett". Inaccuracy in physical book too.
+* 🔍 [Mt4,13/KNB](https://szentiras.hu/api/idezet/Mt4,13/KNB) no white space in "tengermenti". Inaccuracy in physical book too.
 * 🔍 [Lk9,58/KNB](https://szentiras.hu/api/idezet/Lk9,58/KNB) typo in "odujuk". Inaccuracy in physical book too.
 * 🔍 [Lk3,17/KNB](https://szentiras.hu/api/idezet/Lk3,17/KNB) typo in "magtárjába". Inaccuracy in physical book too.
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
