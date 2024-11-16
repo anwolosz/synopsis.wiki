@@ -14,6 +14,7 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Lk11,31/KNB](https://szentiras.hu/api/idezet/Lk11,31/KNB) no white space in "királynőjefelkel".
 * 🔍 [Jn19,32/KNB](https://szentiras.hu/api/idezet/Jn19,32/KNB) no white space in "keresztrefeszítettnek".
 * 🔍 [Lk21,21/KNB](https://szentiras.hu/api/idezet/Lk21,21/KNB) no white space in "ottlévők". Inaccuracy in physical book too.
+* 🔍 [Mk10,17/KNB](https://szentiras.hu/api/idezet/Mk10,17/KNB) no white space in "térdreesett". Inaccuracy in physical book too.
 * 🔍 [Lk9,58/KNB](https://szentiras.hu/api/idezet/Lk9,58/KNB) typo in "odujuk".
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
