@@ -6,6 +6,7 @@ Everything we’ve noticed during the development process that doesn’t belong 
 * 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Integrate {} quotes from physical book consistently. Eg. [Lk1,48/KNB](https://szentiras.hu/api/idezet/Lk1,48/KNB) and [Mt8,4/KNB](https://szentiras.hu/api/idezet/Mt8,4/KNB) both contains {} quote in physical book, but only the first one does in API.
 * 🔍 [Jn21,1/KNB](https://szentiras.hu/api/idezet/Jn21,1/KNB) "Tibériási". Should it be "Tibériás" or "tibériási"?
 * 🔍 [Lk10,33/SZIT](https://szentiras.hu/api/idezet/Lk10,33/SZIT) the only verse here "szamariai" written instead of "szamáriai".
+* 🔍 [Mt25,38/SZIT](https://szentiras.hu/api/idezet/Mt25,38/SZIT) missing the second part of the verse, about clothing.
 * 🔍 KG unify usage of Judea/Júdea. The ratio is ~3 : 43 to Júdea.
 * 🔍 KG unify usage of Nátánael/Nátánáel. Based on the Greek script this name should be written similarly.
 
