@@ -48,14 +48,14 @@ Note: The numbering of other parts remains the same.
 Reason: It refers to 1Cor15,3-8, which is not part of the four gospels.\
 Note: The numbering of other parts remains the same.
 
-*Section 362 is not included.\
+* Section 362 is not included.\
 Reason: It follows the non-canonical ending of Mark.\
 Note: The numbering of other parts remains the same.
 
-*In section 365, the quotation Mk16,15.19 has been separated to Mk16,15 and Mk16,19.\
+* In section 365, the quotation Mk16,15.19 has been separated to Mk16,15 and Mk16,19.\
 Reason: Simplification.
 
-*The structural names of Synopsis have been modified.\
+* The structural names of Synopsis have been modified.\
 Reason: Unification, better readability, etc.\
 Note: All the original structure titles are available at: [structural_titles](https://raw.githubusercontent.com/anwolosz/synopsis/main/resources/synopsis_structural_titles.json). We have a [wiki page](https://github.com/anwolosz/synopsis/wiki/On-Structural-Titles) where we document our title naming process.
 
