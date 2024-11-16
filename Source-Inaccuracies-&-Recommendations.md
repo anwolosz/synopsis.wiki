@@ -40,8 +40,10 @@ This page documents various inaccuracies of the sources we've noticed during dev
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
 * 🔍 [Jn18,23/SZIT](https://szentiras.hu/api/idezet/Jn18,23/SZIT) typo in "bizonyonyítsd". Inaccuracy in physical book too.
-* 🔍 [Lk10,33/SZIT](https://szentiras.hu/api/idezet/Lk10,33/SZIT) the only verse here "szamariai" written instead of "szamáriai". 
+* 🔍 [Lk10,33/SZIT](https://szentiras.hu/api/idezet/Lk10,33/SZIT) the only verse here "szamariai" written instead of "szamáriai".
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
+* 🔍 KG unify usage of Judea/Júdea. The ratio is ~3 : 43 to Júdea.
+* 🔍 KG unify usage of Nátánael/Nátánáel. Based on the Greek script this name should be written similarly.
 * 🔍 EU Mt9,6 the only verse what contains en dash. All other verses contains hyphen. Compare with EU Mk2,10.
 
 ## Legend
