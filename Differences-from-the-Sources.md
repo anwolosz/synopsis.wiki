@@ -15,19 +15,7 @@ Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 [Lk22,20/KNB](https://szentiras.hu/api/idezet/Lk22,20/KNB) no white space in "szövetségaz".
 * 🔍 [Mt12,42/KNB](https://szentiras.hu/api/idezet/Mt12,42/KNB) no white space in "királynőjeföl".
 * 🔍 [Lk11,31/KNB](https://szentiras.hu/api/idezet/Lk11,31/KNB) no white space in "királynőjefelkel".
-* 🔍 [Jn19,32/KNB](https://szentiras.hu/api/idezet/Jn19,32/KNB) no white space in "keresztrefeszítettnek". Inaccuracy in physical book too.
-* 🔍 [Lk21,21/KNB](https://szentiras.hu/api/idezet/Lk21,21/KNB) no white space in "ottlévők". Inaccuracy in physical book too.
-* 🔍 [Mk10,17/KNB](https://szentiras.hu/api/idezet/Mk10,17/KNB) no white space in "térdreesett". Inaccuracy in physical book too.
 * 🔍 [Lk1,25/KNB](https://szentiras.hu/api/idezet/Lk1,25/KNB) no white space in "rámtekintett". Inaccuracy in physical book too.
-* 🔍 [Mt4,13/KNB](https://szentiras.hu/api/idezet/Mt4,13/KNB) no white space in "tengermenti". Inaccuracy in physical book too.
-* 🔍 [Mt5,8/KNB](https://szentiras.hu/api/idezet/Mt5,8/KNB) no white space in "tisztaszívűek". Inaccuracy in physical book too.
-* 🔍 [Mt5,20/KNB](https://szentiras.hu/api/idezet/Mt5,20/KNB) no white space in "igazvoltotok". Inaccuracy in physical book too.
-* 🔍 [Mt6,1/KNB](https://szentiras.hu/api/idezet/Mt6,1/KNB) no white space in "igazvoltotokat". Inaccuracy in physical book too.
-* 🔍 [Lk9,58/KNB](https://szentiras.hu/api/idezet/Lk9,58/KNB) typo in "odujuk". Inaccuracy in physical book too.
-* 🔍 [Lk3,17/KNB](https://szentiras.hu/api/idezet/Lk3,17/KNB) typo in "magtárjába". Inaccuracy in physical book too.
-* 🔍 [Mk1,26/KNB](https://szentiras.hu/api/idezet/Mk1,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
-* 🔍 [Mk9,26/KNB](https://szentiras.hu/api/idezet/Mk9,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
-* 🔍 [Lk9,42/KNB](https://szentiras.hu/api/idezet/Lk9,42/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
