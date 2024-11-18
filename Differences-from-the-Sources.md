@@ -15,7 +15,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
 * 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:".
 * 🔍 [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) unnacessary whitespace before ".".
-* 🔍 [Mt21,5/KNB](https://szentiras.hu/api/idezet/Mt21,5/KNB) ending '«' character is missing starting counterpart. For more context check [Mt21,4-5](https://szentiras.hu/api/idezet/Mt21,4-5/KNB). Our [fix](https://www.synopticus.org/en/KNB/269) is based on [Lk19,30-31](https://szentiras.hu/api/idezet/Lk19,30-1/KNB). 
+* 🔍 [Mt21,5/KNB](https://szentiras.hu/api/idezet/Mt21,5/KNB) ending '«' character is missing starting counterpart. For more context check [Mt21,4-5](https://szentiras.hu/api/idezet/Mt21,4-5/KNB). Our [fix](https://www.synopticus.org/en/KNB/269) is based on [Lk19,30-31](https://szentiras.hu/api/idezet/Lk19,30-31/KNB). 
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
