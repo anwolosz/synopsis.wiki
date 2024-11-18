@@ -3,7 +3,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 * 🔍 [Mk4,20/SZIT](https://szentiras.hu/api/idezet/Mk4,20/SZIT) ending quote is missing, verse end should look like "...a harmadik százszoros termést hoz.”" Inaccuracy in physical book too.
 * 🔍 [Mk6,6-7/SZIT](https://szentiras.hu/api/idezet/Mk6,6-7/SZIT) API response aligns with the physical book; however, based on all other Bible translations, the first sentence of Mk6,7 ("Végigjárta a falvakat és tanított.") should correspond to and be the last sentence of Mk6,6.
-* 🔍 [Mk7,9/SZIT](https://szentiras.hu/api/idezet/Mk7,9/SZIT) ending quote is not correct here, the verse should look like "...hogy hagyományotokat állítsátok a helyére." For more context check [Mk7,9-13/SZIT](https://szentiras.hu/api/idezet/Mk7,9-13/SZIT). Inaccuracy in physical book too.
+* 🔍 [Mk7,9/SZIT](https://szentiras.hu/api/idezet/Mk7,9/SZIT) ending quote is not correct here, the verse end should look like "...hogy hagyományotokat állítsátok a helyére." For more context check [Mk7,9-13/SZIT](https://szentiras.hu/api/idezet/Mk7,9-13/SZIT). Inaccuracy in physical book too.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
