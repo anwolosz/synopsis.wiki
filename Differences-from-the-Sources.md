@@ -1,9 +1,7 @@
 ## Biblical differences
+The following findings are fixed on [**synopticus.org**](synopticus.org):
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
-* 🔍 SZIT quotation Mk6,6a in Synopsis is equivalent with quotation Mk6,6 in SZIT edition.\
-The quotation Mk6,6b in Synopsis is equivalent with beginning of quotation Mk6,7 in SZIT edition.\
-Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
-Note: Probably an error in the editing of the text of the SZIT publisher.
+* 🔍 [Mk6,6-7/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) The API response aligns with the physical book; however, based on all other Bible translations, the first sentence of Mk6,7 ("Végigjárta a falvakat és tanított.") should be the last sentence of Mk6,6.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
