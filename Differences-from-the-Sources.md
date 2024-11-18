@@ -29,10 +29,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Jn11,11/KNB](https://szentiras.hu/api/idezet/Jn11,11/KNB) double white space between words "A" and "barátunk".
 * 🔍 [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB) wrong order of sentences.
 * 🔍 EU Mt9,6 the only verse what contains en dash. All other verses contains hyphen. Compare with EU Mk2,10.
-* 🔍 BT quotation Lk17,3a is equivalent with ending of quotation Lk17,2 in BT edition.\
-In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
-Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
-Note: Probably an error in the editing of the text of the BT publisher.
+* 🔍 BT Lk17,2-3 The last sentence of Lk17,2 ("Uważajcie na siebie!") should correspond to and be the first sentence of Lk17,3. This is how all the other translations are handling these verses.
 
 ## Differences from Synopsis Quattuor Evangeliorum
 
