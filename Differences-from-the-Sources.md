@@ -4,10 +4,6 @@
 The quotation Mk6,6b in Synopsis is equivalent with beginning of quotation Mk6,7 in SZIT edition.\
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the SZIT publisher.
-* 🔍 BT quotation Lk17,3a is equivalent with ending of quotation Lk17,2 in BT edition.\
-In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
-Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
-Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
@@ -30,6 +26,10 @@ Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 [Jn11,11/KNB](https://szentiras.hu/api/idezet/Jn11,11/KNB) double white space between words "A" and "barátunk".
 * 🔍 [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB) wrong order of sentences.
 * 🔍 EU Mt9,6 the only verse what contains en dash. All other verses contains hyphen. Compare with EU Mk2,10.
+* 🔍 BT quotation Lk17,3a is equivalent with ending of quotation Lk17,2 in BT edition.\
+In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
+Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
+Note: Probably an error in the editing of the text of the BT publisher.
 
 ## Differences from Synopsis Quattuor Evangeliorum
 
