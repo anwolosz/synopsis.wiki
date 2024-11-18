@@ -9,7 +9,7 @@ In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT 
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
-* 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" presented in API instead of "…?" in physical book.
+* 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
 * 🔍 [Jn18,23/SZIT](https://szentiras.hu/api/idezet/Jn18,23/SZIT) typo in "bizonyonyítsd". Inaccuracy in physical book too.
 * 🔍 [Mt4,7/KNB](https://szentiras.hu/api/idezet/Mt4,7/KNB) "‘Ne kísértsd az Urat, Istenedet‘" should be closed with "’".
