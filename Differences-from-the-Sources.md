@@ -7,7 +7,7 @@ Note: Probably an error in the editing of the text of the SZIT publisher.
 In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT edition.\
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the BT publisher.
-* 🔍 Wrong order of sentences in [szentiras.hu API](https://szentiras.hu) : [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB).
+* 🔍 [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB) wrong order of sentences.
 * 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:".
 * 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
 * 🔍 [Mt8,4/KNB](https://szentiras.hu/api/idezet/Mt8,4/KNB) no white space in "papnakés".
