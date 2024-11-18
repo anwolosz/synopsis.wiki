@@ -20,7 +20,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
 * 🔍 [Mk13,14/KNB](https://szentiras.hu/api/idezet/Mk13,14/KNB) no white space in "gyalázatott".
-* 🔍 [Mk16,6-7/KNB](https://szentiras.hu/api/idezet/Mk16,6-7/KNB) More starting quotes '' than ending quotes ending '«'. Our [fix](https://www.synopticus.org/en/KNB/269) is based on [Lk19,30-31](https://szentiras.hu/api/idezet/Lk19,30-31/KNB). 
+* 🔍 [Mk16,6-7/KNB](https://szentiras.hu/api/idezet/Mk16,6-7/KNB) More starting quotes ('»') than ending quotes ('«'). Our [fix](https://www.synopticus.org/en/KNB/352) is based on [Lk19,30-31](https://szentiras.hu/api/idezet/Lk19,30-31/KNB). 
 * 🔍 [Lk1,25/KNB](https://szentiras.hu/api/idezet/Lk1,25/KNB) no white space in "rámtekintett". Inaccuracy in physical book too.
 * 🔍 [Lk11,31/KNB](https://szentiras.hu/api/idezet/Lk11,31/KNB) no white space in "királynőjefelkel".
 * 🔍 [Lk18,29/KNB](https://szentiras.hu/api/idezet/Lk18,29/KNB) double white space between words "testvéreit" and "vagy".
