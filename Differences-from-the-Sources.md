@@ -9,16 +9,17 @@ In section 230, the quotation Lk17,3b is equivalent with quotation Lk17,3 in BT 
 Reason: No exceptional numbering follows the main text of the Synopsis compared to other translations.\
 Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB) wrong order of sentences.
+* 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:".
-* 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
 * 🔍 [Mt8,4/KNB](https://szentiras.hu/api/idezet/Mt8,4/KNB) no white space in "papnakés".
-* 🔍 [Mk13,14/KNB](https://szentiras.hu/api/idezet/Mk13,14/KNB) no white space in "gyalázatott".
 * 🔍 [Lk22,20/KNB](https://szentiras.hu/api/idezet/Lk22,20/KNB) no white space in "szövetségaz".
 * 🔍 [Mt12,42/KNB](https://szentiras.hu/api/idezet/Mt12,42/KNB) no white space in "királynőjeföl".
 * 🔍 [Lk11,31/KNB](https://szentiras.hu/api/idezet/Lk11,31/KNB) no white space in "királynőjefelkel".
 * 🔍 [Lk1,25/KNB](https://szentiras.hu/api/idezet/Lk1,25/KNB) no white space in "rámtekintett". Inaccuracy in physical book too.
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
+* 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
+* 🔍 [Mk13,14/KNB](https://szentiras.hu/api/idezet/Mk13,14/KNB) no white space in "gyalázatott".
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
 * 🔍 [Lk18,29/KNB](https://szentiras.hu/api/idezet/Lk18,29/KNB) double white space between words "testvéreit" and "vagy".
 * 🔍 [Jn11,11/KNB](https://szentiras.hu/api/idezet/Jn11,11/KNB) double white space between words "A" and "barátunk".
@@ -26,7 +27,6 @@ Note: Probably an error in the editing of the text of the BT publisher.
 * 🔍 [Lk21,9/KNB](https://szentiras.hu/api/idezet/Lk21,9/KNB) unnacessary whitespace before ";".
 * 🔍 [Mt4,7/KNB](https://szentiras.hu/api/idezet/Mt4,7/KNB) "‘Ne kísértsd az Urat, Istenedet‘" should be closed with "’".
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" presented in API instead of "…?" in physical book.
-* 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
 * 🔍 [Jn18,23/SZIT](https://szentiras.hu/api/idezet/Jn18,23/SZIT) typo in "bizonyonyítsd". Inaccuracy in physical book too.
 * 🔍 EU Mt9,6 the only verse what contains en dash. All other verses contains hyphen. Compare with EU Mk2,10.
