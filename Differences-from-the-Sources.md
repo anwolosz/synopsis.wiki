@@ -1,5 +1,5 @@
 ## Biblical differences
-The following findings are fixed on [**synopticus.org**](synopticus.org):
+The following findings have been corrected on [synopticus.org](https://www.synopticus.org/eu/):
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 * 🔍 [Mk6,6-7/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) The API response aligns with the physical book; however, based on all other Bible translations, the first sentence of Mk6,7 ("Végigjárta a falvakat és tanított.") should be the last sentence of Mk6,6.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
