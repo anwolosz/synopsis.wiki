@@ -2,7 +2,7 @@
 The following findings have been corrected on [synopticus.org](https://www.synopticus.org/en/):
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 * 🔍 [Mk4,20/SZIT](https://szentiras.hu/api/idezet/Mk4,20/SZIT) ending quote is missing, verse end should look like "...a harmadik százszoros termést hoz.”" Inaccuracy in physical book too.
-* 🔍 [Mk6,6-7/SZIT](https://szentiras.hu/api/idezet/Mk6,6-7/SZIT) API response aligns with the physical book; however, based on all other Bible translations, the first sentence of SZIT Mk6,7 ("Végigjárta a falvakat és tanított.") should correspond to and be the last sentence of Mk6,6.
+* 🔍 [Mk6,6-7/SZIT](https://szentiras.hu/api/idezet/Mk6,6-7/SZIT) API response aligns with the physical book; however, based on all other Bible translations, the first sentence of SZIT Mk6,7 ("Végigjárta a falvakat és tanított.") should belong to and be the last sentence of Mk6,6.
 * 🔍 [Mk7,9/SZIT](https://szentiras.hu/api/idezet/Mk7,9/SZIT) ending quote is not correct here, the verse end should look like "...hogy hagyományotokat állítsátok a helyére." For more context check [Mk7,9-13](https://szentiras.hu/api/idezet/Mk7,9-13/SZIT). Inaccuracy in physical book too.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
@@ -29,7 +29,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Jn11,11/KNB](https://szentiras.hu/api/idezet/Jn11,11/KNB) double white space between words "A" and "barátunk".
 * 🔍 [Jn19,24/KNB](https://szentiras.hu/api/idezet/Jn19,24/KNB) wrong order of sentences.
 * 🔍 EU Mt9,6 the only verse what contains en dash. All other verses contains hyphen. Compare with EU Mk2,10.
-* 🔍 BT Lk17,2-3 the last sentence of BT Lk17,2 ("Uważajcie na siebie!") should correspond to and be the first sentence of Lk17,3. This is how all the other translations are handling these verses.
+* 🔍 BT Lk17,2-3 the last sentence of BT Lk17,2 ("Uważajcie na siebie!") should belong to and be the first sentence of Lk17,3. This is how all the other translations are handling these verses.
 
 ## Differences from Synopsis Quattuor Evangeliorum
 
