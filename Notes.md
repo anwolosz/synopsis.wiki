@@ -13,6 +13,7 @@ Everything we’ve noticed during the development process that doesn’t belong 
 * 🔍 [Lk3,17/KNB](https://szentiras.hu/api/idezet/Lk3,17/KNB) typo in "magtárjába". Inaccuracy in physical book too.
 * 🔍 [Mk1,26/KNB](https://szentiras.hu/api/idezet/Mk1,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
 * 🔍 [Mk9,26/KNB](https://szentiras.hu/api/idezet/Mk9,26/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
+* 🔍 [Mk9,27/KNB](https://szentiras.hu/api/idezet/Mk9,27/KNB) typo in "kézenfogva". Inaccuracy in physical book too.
 * 🔍 [Lk9,42/KNB](https://szentiras.hu/api/idezet/Lk9,42/KNB) typo in "össze-vissza". Inaccuracy in physical book too.
 * 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Do not considered xml tags as white space. Eg. if xml tags are white spaces [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) contains (not needed) double white space.
 * 🔍 General recommendation to KNB on [szentiras.hu API](https://szentiras.hu): Integrate {} quotes from physical book consistently. Eg. [Lk1,48/KNB](https://szentiras.hu/api/idezet/Lk1,48/KNB) and [Mt8,4/KNB](https://szentiras.hu/api/idezet/Mt8,4/KNB) both contains {} quote in physical book, but only the first one does in API.
