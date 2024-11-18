@@ -3,7 +3,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 * 🔍 [Mk4,20/SZIT](https://szentiras.hu/api/idezet/Mk4,20/SZIT) ending quote is missing, verse end should look like "...a harmadik százszoros termést hoz.”" Inaccuracy in physical book too.
 * 🔍 [Mk6,6-7/SZIT](https://szentiras.hu/api/idezet/Mk6,6-7/SZIT) API response aligns with the physical book; however, based on all other Bible translations, the first sentence of Mk6,7 ("Végigjárta a falvakat és tanított.") should correspond to and be the last sentence of Mk6,6.
-* 🔍 [Mk7,9/SZIT](https://szentiras.hu/api/idezet/Mk7,9/SZIT) ending quote is not correct here, the verse end should look like "...hogy hagyományotokat állítsátok a helyére." For more context check [Mk7,9-13/SZIT](https://szentiras.hu/api/idezet/Mk7,9-13/SZIT). Inaccuracy in physical book too.
+* 🔍 [Mk7,9/SZIT](https://szentiras.hu/api/idezet/Mk7,9/SZIT) ending quote is not correct here, the verse end should look like "...hogy hagyományotokat állítsátok a helyére." For more context check [Mk7,9-13](https://szentiras.hu/api/idezet/Mk7,9-13/SZIT). Inaccuracy in physical book too.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
 * 🔍 [Jn13,9/SZIT](https://szentiras.hu/api/idezet/Jn13,9/SZIT) starting quote is missing, verse beginning should look like "„Akkor, Uram, ne csak a lábamat...". Inaccuracy in physical book too.
@@ -15,7 +15,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Mt13,5/KNB](https://szentiras.hu/api/idezet/Mt13,5/KNB) double white space between words "helyre" and "estek".
 * 🔍 [Mt19,4/KNB](https://szentiras.hu/api/idezet/Mt19,4/KNB) no white space after question mark: "<em>‘férfinak és nőnek alkotta őket’</em>?És így szólt:".
 * 🔍 [Mt19,5/KNB](https://szentiras.hu/api/idezet/Mt19,5/KNB) unnacessary whitespace before ".".
-* 🔍 [Mt21,5/KNB](https://szentiras.hu/api/idezet/Mt21,5/KNB) ending '«' character is missing starting counterpart. For more context check [Mt21,4-5/KNB](https://szentiras.hu/api/idezet/Mt21,4-5/KNB). Our [fix](https://www.synopticus.org/en/KNB/269) is based on [Lk19,30-31/KNB](https://szentiras.hu/api/idezet/Lk19,30-1/KNB). 
+* 🔍 [Mt21,5/KNB](https://szentiras.hu/api/idezet/Mt21,5/KNB) ending '«' character is missing starting counterpart. For more context check [Mt21,4-5](https://szentiras.hu/api/idezet/Mt21,4-5/KNB). Our [fix](https://www.synopticus.org/en/KNB/269) is based on [Lk19,30-31](https://szentiras.hu/api/idezet/Lk19,30-1/KNB). 
 * 🔍 [Mk2,17/KNB](https://szentiras.hu/api/idezet/Mk2,17/KNB) double white space between words "egészségeseknek" and "kell".
 * 🔍 [Mk3,26/KNB](https://szentiras.hu/api/idezet/Mk3,26/KNB) double white space between words "a" and "sátán".
 * 🔍 [Mk8,18/KNB](https://szentiras.hu/api/idezet/Mk8,18/KNB) no white space after question mark: "hallotok?Nem emlékeztek".
