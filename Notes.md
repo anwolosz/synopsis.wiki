@@ -1,5 +1,9 @@
 Everything we’ve noticed during the development process that doesn’t belong to any other page is collected here.
 * 🔍 Nova Vulgata is parsed from [vatican.va](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_novum-testamentum_lt.html). Some typos have been noticed. A lot of typos are [known](https://www.sacredbible.org/articles/nova-vulgata-typos.htm), and some of them are corrected, but not all of them (e.g. "diffficile"). Due to a lack of expertise on Latin we did not fixed any typos in Nova Vulgata.
+* [Lk19,26/NV](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-lucam_lt.html#19) there is no need for the starting quote in “Omni habenti dabitur...
+* [Lk20,5/NV] (https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-lucam_lt.html#20) missing ending quote: “Quare non credidistis illi?<”>
+* [Jn6,45/NV](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-ioannem_lt.html#6) “Et erunt omnes docibiles Dei “ -> the second one should be <”>
+* [Jn9,11/NV](https://www.vatican.va/archive/bible/nova_vulgata/documents/nova-vulgata_nt_evang-ioannem_lt.html#9) “Vade ad Siloam et lava! “ -> the second one should be <”>
 * 🔍 On [bible-researcher.com](https://www.bible-researcher.com/parallels3.html) in section 348. John citation is: 19.25-27. In Synopsis Quattuor Evangeliorum it is 19,24b-27.
 * 🔍 [szentiras.hu API](https://szentiras.hu) sometimes contains an unnecessary white space in the end of "szoveg" field. Eg. [Jn1,36/KG](https://szentiras.hu/api/idezet/Jn1,36/KG), [Jn20,16/KNB](https://szentiras.hu/api/idezet/Jn20,16/KNB).
 * 🔍 [Jn19,32/KNB](https://szentiras.hu/api/idezet/Jn19,32/KNB) no white space in "keresztrefeszítettnek". Inaccuracy in physical book too.
