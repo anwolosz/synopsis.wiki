@@ -1,4 +1,4 @@
-## Biblical differences
+## Differences in the biblical texts
 The following findings have been corrected on [synopticus.org](https://www.synopticus.org/en/):
 * 🔍 [Jn13,13/KG](https://szentiras.hu/api/idezet/Jn13,13/KG) unnacessary whitespace before ".".
 * 🔍 [Mk4,20/SZIT](https://szentiras.hu/api/idezet/Mk4,20/SZIT) ending quote is missing, verse end should look like "...a harmadik százszoros termést hoz.”" Inaccuracy in physical book too.
