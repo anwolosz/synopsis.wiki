@@ -1,1 +1,1 @@
-Welcome to the synopsis wiki!
+Welcome to the Synopsis wiki!
