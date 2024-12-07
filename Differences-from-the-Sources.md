@@ -6,6 +6,7 @@ The following findings have been corrected on [synopticus.org](https://www.synop
 * 🔍 [Mk7,9/SZIT](https://szentiras.hu/api/idezet/Mk7,9/SZIT) ending quote is not correct here, the verse end should look like "...hogy hagyományotokat állítsátok a helyére." For more context check [Mk7,9-13](https://szentiras.hu/api/idezet/Mk7,9-13/SZIT). Inaccuracy in physical book too.
 * 🔍 [Mk8,18/SZIT](https://szentiras.hu/api/idezet/Mk8,18/SZIT) typo in "hallottok". Inaccuracy in physical book too.
 * 🔍 [Mk9,23/SZIT](https://szentiras.hu/api/idezet/Mk9,23/SZIT) "?…" is presented but the correct ordering is "…?".
+* 🔍 [Mt7,21-22/SZIT](https://szentiras.hu/api/idezet/Mt7,21-22/SZIT) the last sentence of SZIT Mt7,21 ("Sokan mondják majd nekem azon a napon:") should belong to and be the first sentence of Mt7,22. This is how all the other translations are handling these verses.
 * 🔍 [Jn13,9/SZIT](https://szentiras.hu/api/idezet/Jn13,9/SZIT) starting quote is missing, verse beginning should look like "„Akkor, Uram, ne csak a lábamat...". Inaccuracy in physical book too.
 * 🔍 [Jn16,17/SZIT](https://szentiras.hu/api/idezet/Jn16,17/SZIT) typo in "taníványok". Inaccuracy in physical book too.
 * 🔍 [Jn18,23/SZIT](https://szentiras.hu/api/idezet/Jn18,23/SZIT) typo in "bizonyonyítsd". Inaccuracy in physical book too.
